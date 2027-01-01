@@ -104,7 +104,7 @@ jobs:
 
     - name: Update coverage pull request comment
       if: github.event_name == 'pull_request' && !github.event.pull_request.head.repo.fork
-      uses: marocchino/sticky-pull-request-comment@v3
+      uses: marocchino/sticky-pull-request-comment@v4
       with:
         path: coverage-report.md
 
